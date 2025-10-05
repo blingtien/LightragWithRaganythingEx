@@ -1,0 +1,101 @@
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+!env.*.sample
+*.key
+*.pem
+*secret*
+*password*
+*apikey*
+*.credentials
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+myenv/
+*.pyc
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.next/
+out/
+build/
+.cache/
+.parcel-cache/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database Data
+*.db
+*.sqlite
+*.sqlite3
+neo4j_data/
+neo4j_logs/
+postgres_data/
+rag_storage/
+
+# Runtime Data
+inputs/
+temp_content/
+temp_uploads/
+models/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# OS
+Thumbs.db
+.DS_Store
+
+# MCP
+.playwright-mcp/

@@ -1,0 +1,135 @@
+# ===================================================
+# 只管理这些文件夹: lightrag/, lightrag_webui/, examples/
+# 其他所有内容都要 ignore
+# ===================================================
+
+# 先忽略所有文件和文件夹
+*
+
+# 然后明确包含需要管理的文件夹和文件
+!lightrag/
+!lightrag/**
+!lightrag_webui/
+!lightrag_webui/**
+!examples/
+!examples/**
+
+# 包含重要的项目文件
+!.gitignore
+!README.md
+!README-*.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
+!pyproject.toml
+!setup.py
+!requirements.txt
+!requirements-*.txt
+!package.json
+!package-lock.json
+
+# 但是排除这些文件夹中的特定内容
+lightrag/**/__pycache__/
+lightrag/**/*.py[cod]
+lightrag/**/*.egg-info/
+lightrag/**/.cache/
+lightrag/**/.pytest_cache/
+lightrag/**/.mypy_cache/
+lightrag/**/.ruff_cache/
+lightrag/**/*.log
+lightrag/**/*.log.*
+
+lightrag_webui/node_modules/
+lightrag_webui/.next/
+lightrag_webui/out/
+lightrag_webui/build/
+lightrag_webui/dist/
+lightrag_webui/.cache/
+lightrag_webui/.vite/
+lightrag_webui/.turbo/
+lightrag_webui/**/__pycache__/
+lightrag_webui/**/*.py[cod]
+lightrag_webui/**/*.log
+lightrag_webui/**/*.log.*
+
+examples/**/output/
+examples/**/outputs/
+examples/**/__pycache__/
+examples/**/*.py[cod]
+examples/**/*.log
+examples/**/*.log.*
+examples/**/temp/
+examples/**/cache/
+
+# IDE 和编辑器文件 (在所有目录中)
+**/.idea/
+**/.vscode/
+**/.DS_Store
+
+# 临时文件和缓存 (在所有目录中)
+**/temp/
+**/tmp/
+**/.cache/
+**/.temp/
+
+# 日志文件 (在所有目录中)
+**/*.log
+**/*.log.*
+
+# Python 缓存 (在所有目录中)
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+
+# 虚拟环境相关
+myenv/
+.venv/
+env/
+venv/
+*.env
+.env.*
+!.env.example
+
+# 数据和存储目录
+neo4j_data/
+inputs/
+rag_storage/
+data/
+storage/
+
+# 构建和分发
+dist/
+build/
+site/
+
+# 测试相关
+test_*
+**/test_*
+
+# 项目特定的忽略文件
+*.ignore.*
+TODO.md
+ignore_this.txt
+
+# 其他不需要版本控制的文件
+*.deb
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+optimization_strategies.py
+production_deployment_example.py
+simple_multimodal_setup.py
+integration_example.py
+lightrag_config.py
+create_postgres_db.sql
+cuda-keyring_*.deb
+init_doc.txt
+architecture_fusion_analysis.md
+performance_optimization_strategies.md
+MULTIMODAL_QUICK_START.md
+DEADLOCK_PREVENTION_GUIDE.md
+lightrag.log
+lightrag_server.log
+test_mineru_compat.py
+test_db_connections.py
